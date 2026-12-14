@@ -147,6 +147,29 @@ int main()
 Thus, the program is verified successfully
 
 # EXP NO:4   PROGRAM TO READ A FILE NAME FROM USER, WRITE THAT FILE AND INSERT TEXT IN TO THAT FILE
+
+## Aim:
+To write a C program to read, a file and insert text in that file
+
+## Algorithm:
+1.	Include the necessary header file stdio.h.
+2.	Begin the main function.
+3.	Declare a file pointer p.
+Declare character arrays name and text. Declare an integer variable num.
+4.	Prompt the user to enter a file name and the number of strings.
+Use scanf to input the file name into the name array and the number of strings into the num variable.
+5.	Use fopen to open a file with the name provided by the user in write mode ("w").
+-	If successful, continue to the next step.
+-	If unsuccessful, print an error message and exit the program with a non-zero status.
+6.	Print a message indicating that the file has been opened successfully.
+1.	Use a loop to input strings from the user and write them to the file using fputs.
+2.	Use fclose to close the file.
+3.	Print a message indicating that data has been added successfully.
+4.	End the main function.
+5.	Return 0 to indicate successful program execution.
+## Program:
+
+```
 #include <stdio.h>
 
 int main() {
